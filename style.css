@@ -1,5 +1,5 @@
 html {
-    background-color: rgb(195, 223, 174);
+    background-color: rgb(216, 221, 171);
     background-image: url("backgrounds/IMG_6381.JPG"); 
 }
 
@@ -41,7 +41,7 @@ h1 {
     color:red;
 }
 
-/* main page */
+/* index page */
 .menu {
     margin-top: 50px;
     margin-left: 10px;
