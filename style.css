@@ -108,8 +108,8 @@ h1 {
 }
 
 .works {
-    height: 80vh;
-    width: 70vw;
+    height: auto;
+    width: auto;
     transition: transform 0.5s ease;
 }
 
