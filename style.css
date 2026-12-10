@@ -116,7 +116,7 @@ h1 {
 .works {
     /* height: auto; */
     width: 75%;
-    max-width: 400px;
+    max-width: 100px;
     transition: transform 0.5s ease;
 }
 
